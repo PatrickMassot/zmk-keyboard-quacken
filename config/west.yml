@@ -5,9 +5,11 @@ manifest:
   remotes:
     - name: OneDeadKey
       url-base: https://github.com/OneDeadKey
+    - name: PatrickMassot
+      url-base: https://github.com/PatrickMassot
   projects:
     - name: zmk-config-aekeynox
-      remote: OneDeadKey
+      remote: PatrickMassot
       revision: main
       import:
         file: config/west.yml
